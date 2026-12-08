@@ -18,6 +18,7 @@ import { establishSession, restoreSession } from './session-workflows';
 
 // todo: add testcases
 // todo: centrailise common configs like ts config
+// todo: add loader for remote modules import
 
 export const App = () => {
   const navigate = useNavigate();
