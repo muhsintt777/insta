@@ -74,6 +74,7 @@ module.exports = {
         // ],
       },
     },
+    // todo: add proper linter config
     {
       files: ['packages/shared/src/**/*.{ts,tsx}'],
       rules: {
