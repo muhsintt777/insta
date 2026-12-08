@@ -16,6 +16,9 @@ import { emitErrorToast } from './emit-error-toast';
 import { ProtectedRoute } from './protected-route';
 import { establishSession, restoreSession } from './session-workflows';
 
+// todo: add testcases
+// todo: centrailise common configs like ts config
+
 export const App = () => {
   const navigate = useNavigate();
   const dispatch = useAppDispatch();
