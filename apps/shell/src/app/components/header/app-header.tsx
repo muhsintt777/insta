@@ -46,8 +46,8 @@ export const Header = memo(() => {
 
   const onProfileClick = useCallback(() => {
     handleClose();
-    if (pathname === APP_ROUTES.USER) return;
-    navigate(APP_ROUTES.USER);
+    if (pathname === APP_ROUTES.PROFILE) return;
+    navigate(APP_ROUTES.PROFILE);
   }, [handleClose, navigate, pathname]);
 
   const handleThemeSwitch = useCallback(() => {

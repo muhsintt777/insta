@@ -3,7 +3,7 @@ export const APP_ROUTES = {
   FRIENDS: '/friends',
   CHAT: '/chat',
   NOTIFICATIONS: '/notifications',
-  USER: '/user',
+  PROFILE: '/profile',
 
   LOGIN: '/auth/login',
   SIGNUP: '/auth/signup',
